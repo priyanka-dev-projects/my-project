@@ -1,0 +1,46 @@
+.project-card {
+  font-family: 'Roboto';
+}
+
+.project-image {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.project-title {
+  font-size: 20px;
+  color: #171f46;
+}
+
+.duration-container {
+  display: flex;
+  align-items: center;
+}
+
+.icon {
+  color: #0967d2;
+  margin-right: 6px;
+}
+
+.duration-text {
+  font-size: 14px;
+  color: #1e293b;
+}
+
+.project-description {
+  margin: 12px 0;
+  color: #1e293b;
+}
+
+.visit-link {
+  color: #0967d2;
+  font-weight: 500;
+  text-decoration: none;
+}
